@@ -1,0 +1,80 @@
+{
+  "posts": [
+    {
+      "id": "1",
+      "title": "a title",
+      "views": 100
+    },
+    {
+      "id": "2",
+      "title": "another title",
+      "views": 200
+    },
+    {
+      "title": "sasa",
+      "views": 0,
+      "id": "qOvu6aT7Guk"
+    },
+    {
+      "title": "",
+      "views": 0,
+      "id": "wHsLLqRKjrY"
+    },
+    {
+      "title": "",
+      "views": 0,
+      "id": "kD5_I5pkY5s"
+    },
+    {
+      "title": "sas",
+      "views": 0,
+      "id": "M9bUBmRyrJI"
+    },
+    {
+      "title": "",
+      "views": 0,
+      "id": "C5etl-29zSY"
+    },
+    {
+      "title": "",
+      "views": 0,
+      "id": "Ka0YzE_2leA"
+    },
+    {
+      "title": "",
+      "views": 0,
+      "id": "T8lfN3lTvm8"
+    },
+    {
+      "title": "ds",
+      "views": 0,
+      "id": "GNsKhTxXxp8"
+    },
+    {
+      "title": "",
+      "views": 0,
+      "id": "BRtSCuZvHo0"
+    },
+    {
+      "title": "",
+      "views": 0,
+      "id": "KF3oksCxMPQ"
+    }
+  ],
+  "comments": [
+    {
+      "id": "1",
+      "text": "a comment about post 1",
+      "postId": "1"
+    },
+    {
+      "id": "2",
+      "text": "another comment about post 1",
+      "postId": "1"
+    }
+  ],
+  "profile": {
+    "name": "typicode"
+  },
+  "$schema": "./node_modules/json-server/schema.json"
+}
